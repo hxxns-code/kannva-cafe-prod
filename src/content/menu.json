@@ -1,0 +1,432 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "slug": "fruehstueck",
+      "name": {
+        "de": "Frühstück",
+        "en": "Breakfast"
+      },
+      "note": {
+        "de": "Alle Teller werden mit 2 Brötchen, Gurken, Tomaten, Marmelade, Butter und Oliven serviert.",
+        "en": "All plates are served with 2 bread rolls, cucumber, tomatoes, jam, butter and olives."
+      },
+      "items": [
+        {
+          "id": 1,
+          "name": {
+            "de": "Rührei",
+            "en": "Scrambled eggs"
+          },
+          "description": {
+            "de": "Fein gewürztes Rührei",
+            "en": "Finely seasoned scrambled eggs"
+          },
+          "price": "6.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 2,
+          "name": {
+            "de": "Rührei mit Sucuk",
+            "en": "Scrambled eggs with sucuk"
+          },
+          "description": {
+            "de": "Fein gewürztes Rührei mit Sucuk",
+            "en": "Finely seasoned scrambled eggs with sucuk"
+          },
+          "price": "7.90",
+          "available": true,
+          "featured": true,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 3,
+          "name": {
+            "de": "Käseplatte",
+            "en": "Cheese platter"
+          },
+          "description": {
+            "de": "Brie, Mozzarella, Feta und Gouda, Salat",
+            "en": "Brie, mozzarella, feta and Gouda, salad"
+          },
+          "price": "7.90",
+          "available": true,
+          "featured": true,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 4,
+          "name": {
+            "de": "Bauernfrühstück",
+            "en": "Farmer's breakfast"
+          },
+          "description": {
+            "de": "Fein gewürztes Rührei mit Kartoffeln",
+            "en": "Finely seasoned scrambled eggs with potatoes"
+          },
+          "price": "8.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 5,
+          "name": {
+            "de": "Großes Frühstück für 1 Person",
+            "en": "Large breakfast for 1 person"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "8.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 7,
+          "name": {
+            "de": "Menemen klassisch",
+            "en": "Menemen, classic"
+          },
+          "description": {
+            "de": "Eier mit Lauchzwiebeln, Tomaten, Sucuk",
+            "en": "Eggs with spring onions, tomatoes, sucuk"
+          },
+          "price": "9.90",
+          "available": true,
+          "featured": true,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 8,
+          "name": {
+            "de": "Menemen Vegetarisch",
+            "en": "Vegetarian Menemen"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "7.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 9,
+          "name": {
+            "de": "Französisches Frühstück",
+            "en": "French breakfast"
+          },
+          "description": {
+            "de": "1 Croissant mit Obst statt Brötchen",
+            "en": "1 croissant with fruit instead of bread rolls"
+          },
+          "price": "6.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "pizza",
+      "name": {
+        "de": "Pizza",
+        "en": "Pizza"
+      },
+      "note": {
+        "de": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": 11,
+          "name": {
+            "de": "Pizza Margherita",
+            "en": "Margherita pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "10.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 12,
+          "name": {
+            "de": "Pizza Mozzarella",
+            "en": "Mozzarella pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "10.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 13,
+          "name": {
+            "de": "Salami Pizza",
+            "en": "Salami pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "13.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 14,
+          "name": {
+            "de": "Pizza Champignons",
+            "en": "Mushroom pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "12.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 15,
+          "name": {
+            "de": "Vegetarische Pizza",
+            "en": "Vegetarian pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "11.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 16,
+          "name": {
+            "de": "Pizza Vier Käse",
+            "en": "Four cheese pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "12.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 17,
+          "name": {
+            "de": "Pizza Sucuk",
+            "en": "Sucuk pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "12.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 18,
+          "name": {
+            "de": "Tandoori Chicken Pizza",
+            "en": "Tandoori chicken pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "14.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 19,
+          "name": {
+            "de": "Thunfisch Pizza",
+            "en": "Tuna pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "13.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 20,
+          "name": {
+            "de": "Pizza Shrimps",
+            "en": "Shrimp pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "13.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 21,
+          "name": {
+            "de": "Pizza Scampi",
+            "en": "Scampi pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "13.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 22,
+          "name": {
+            "de": "Meeresfrüchte Pizza",
+            "en": "Seafood pizza"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "13.90",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        }
+      ]
+    }
+  ]
+}

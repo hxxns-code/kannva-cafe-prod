@@ -1,0 +1,117 @@
+{
+  "name": "KannVa Café & Coffee House",
+  "phone": "+49 176 706 75964",
+  "email": "kannvacafe@gmail.com",
+  "address": {
+    "street": "Wexstraße 23",
+    "postal_code": "10715",
+    "city": "Berlin"
+  },
+  "mapsUrl": "https://maps.app.goo.gl/TLNeqJUFuCEX3nWi7",
+  "instagramUrl": "https://www.instagram.com/cafe.kannva/",
+  "facebookUrl": "https://www.facebook.com/cafe.kannva",
+  "about": {
+    "de": "Wir freuen uns, KannVa ins Herz von Berlin zu bringen! Inspiriert von der Kultur und Energie dieser faszinierenden Stadt, bieten wir dir frische, schmackhafte Gerichte für jeden Geschmack. Unser Café liegt in der Wexstraße und bietet einen warmen, einladenden Raum, um Mahlzeiten zu genießen.",
+    "en": "We are delighted to bring KannVa to the heart of Berlin! Inspired by the culture and energy of this fascinating city, we serve fresh, flavourful dishes for every taste. Our café on Wexstraße is a warm, welcoming place to enjoy a meal."
+  },
+  "aboutImages": [
+    {
+      "url": "/images/about/c3b83775b9c5404480eb323af902e24c.webp",
+      "srcSet": "/images/about/c3b83775b9c5404480eb323af902e24c-640.webp 640w, /images/about/c3b83775b9c5404480eb323af902e24c-1024.webp 1024w, /images/about/c3b83775b9c5404480eb323af902e24c.webp 1600w",
+      "alt": {
+        "de": "Theke mit Espressomaschine, Menütafeln und goldenem KannVa-Schriftzug",
+        "en": "Counter with espresso machine, menu boards and golden KannVa lettering"
+      },
+      "width": 1600,
+      "height": 1195
+    },
+    {
+      "url": "/images/about/50423ff8501a4587bc4d214d278d5beb.webp",
+      "srcSet": "/images/about/50423ff8501a4587bc4d214d278d5beb-640.webp 640w, /images/about/50423ff8501a4587bc4d214d278d5beb-1024.webp 1024w, /images/about/50423ff8501a4587bc4d214d278d5beb.webp 1600w",
+      "alt": {
+        "de": "Pizza mit hellem Saucenmuster, Oliven, Paprika und Kräutern auf einem Holztisch",
+        "en": "Pizza with a light sauce drizzle, olives, peppers and herbs on a wooden table"
+      },
+      "width": 1600,
+      "height": 1195
+    },
+    {
+      "url": "/images/about/190b8ebcb1af4683b0e9ceacb73ab103.webp",
+      "srcSet": "/images/about/190b8ebcb1af4683b0e9ceacb73ab103-640.webp 640w, /images/about/190b8ebcb1af4683b0e9ceacb73ab103-1024.webp 1024w, /images/about/190b8ebcb1af4683b0e9ceacb73ab103.webp 1600w",
+      "alt": {
+        "de": "Pizza mit Tomaten, Basilikum und geschmolzenem Käse auf einem Holzteller am Fenster",
+        "en": "Pizza with tomatoes, basil and melted cheese on a wooden plate by the window"
+      },
+      "width": 1600,
+      "height": 1195
+    },
+    {
+      "url": "/images/about/c01d7c6c59344988812201fa1616f683.webp",
+      "srcSet": "/images/about/c01d7c6c59344988812201fa1616f683-640.webp 640w, /images/about/c01d7c6c59344988812201fa1616f683-1024.webp 1024w, /images/about/c01d7c6c59344988812201fa1616f683.webp 1600w",
+      "alt": {
+        "de": "Sitzbereich mit Sesseln, Tischen und dem KannVa-Schriftzug an der Wand",
+        "en": "Seating area with armchairs, tables and the KannVa lettering on the wall"
+      },
+      "width": 1600,
+      "height": 1195
+    },
+    {
+      "url": "/images/about/662d380ac56e44c6b8248be4c5b6519a.webp",
+      "srcSet": "/images/about/662d380ac56e44c6b8248be4c5b6519a-640.webp 640w, /images/about/662d380ac56e44c6b8248be4c5b6519a-1024.webp 1024w, /images/about/662d380ac56e44c6b8248be4c5b6519a.webp 1086w",
+      "alt": {
+        "de": "Pizza mit hellem Saucenmuster, Oliven, Paprika und Basilikum auf einem Holzteller",
+        "en": "Pizza with a light sauce drizzle, olives, peppers and basil on a wooden plate"
+      },
+      "width": 1086,
+      "height": 1448
+    }
+  ],
+  "openingHours": {
+    "mon": {
+      "open": "09:00",
+      "close": "18:00",
+      "closed": false
+    },
+    "tue": {
+      "open": "06:00",
+      "close": "21:00",
+      "closed": false
+    },
+    "wed": {
+      "open": "06:00",
+      "close": "21:00",
+      "closed": false
+    },
+    "thu": {
+      "open": "06:00",
+      "close": "21:00",
+      "closed": false
+    },
+    "fri": {
+      "open": "06:00",
+      "close": "21:00",
+      "closed": false
+    },
+    "sat": {
+      "open": "06:00",
+      "close": "21:00",
+      "closed": false
+    },
+    "sun": {
+      "open": "06:00",
+      "close": "21:00",
+      "closed": false
+    }
+  },
+  "exceptions": [],
+  "legal": {
+    "impressum": {
+      "de": "Angaben gemäß § 5 DDG\n\nKannVa Café & Coffee House\nInhaber: Hafiz Muhammad Umair\nWexstraße 23\n10715 Berlin\nDeutschland\n\nKontakt\nTelefon: +49 176 706 75964\nE-Mail: kannvacafe@gmail.com\n\nVerantwortlich für den Inhalt nach § 18 Abs. 2 MStV:\nHafiz Muhammad Umair, Wexstraße 23, 10715 Berlin\n\nBildnachweis\nAlle auf dieser Website verwendeten Fotos wurden im KannVa Café & Coffee House aufgenommen und zeigen das Café sowie seine Speisen.\n\nVerbraucherstreitbeilegung\nWir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.\n\nHaftung für Inhalte\nWir erstellen die Inhalte dieser Website mit größter Sorgfalt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.\n\nHaftung für Links\nDiese Website enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen entfernen wir solche Links unverzüglich.",
+      "en": "Information according to Section 5 DDG (German Digital Services Act)\n\nKannVa Café & Coffee House\nOwner: Hafiz Muhammad Umair\nWexstraße 23\n10715 Berlin\nGermany\n\nContact\nPhone: +49 176 706 75964\nEmail: kannvacafe@gmail.com\n\nResponsible for content according to Section 18(2) MStV:\nHafiz Muhammad Umair, Wexstraße 23, 10715 Berlin\n\nImage credits\nAll photographs used on this website were taken at KannVa Café & Coffee House and show the café and its food.\n\nConsumer dispute resolution\nWe are neither willing nor obliged to participate in dispute resolution proceedings before a consumer arbitration board.\n\nLiability for content\nWe prepare the content of this website with the greatest care. However, we cannot guarantee that the content is accurate, complete or up to date. As a service provider we are responsible for our own content on these pages in accordance with general law pursuant to Section 7(1) DDG. Under Sections 8 to 10 DDG, however, we are not obliged as a service provider to monitor transmitted or stored third-party information or to investigate circumstances that indicate unlawful activity. Obligations to remove or block the use of information under general law remain unaffected.\n\nLiability for links\nThis website contains links to external third-party websites whose content we have no influence over. We therefore cannot accept any liability for this third-party content. The respective provider or operator of a linked page is always responsible for its content. Unlawful content was not identifiable at the time of linking. Permanent monitoring of linked pages is not reasonable without concrete indications of a legal violation. We will remove such links immediately if we become aware of any legal violations.\n\nThis English translation is provided for convenience. The German version is legally binding."
+    },
+    "privacy": {
+      "de": "1. Verantwortlicher\nVerantwortlich für die Datenverarbeitung auf dieser Website ist:\nHafiz Muhammad Umair\nKannVa Café & Coffee House\nWexstraße 23, 10715 Berlin, Deutschland\nTelefon: +49 176 706 75964\nE-Mail: kannvacafe@gmail.com\n\n2. Hosting und Server-Logfiles\nDiese Website wird bei einem externen Hosting-Dienstleister gehostet. Beim Aufruf der Website erhebt der Server automatisch Informationen, die Ihr Browser übermittelt: IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Adresse und Datei, übertragene Datenmenge, HTTP-Status, Referrer-URL sowie Browser- und Betriebssystemangaben (User-Agent). Diese Daten dienen dem sicheren und stabilen Betrieb der Website, der Fehleranalyse und der Abwehr von Missbrauch (Art. 6 Abs. 1 lit. f DSGVO). Eine Zusammenführung mit anderen Daten oder eine Auswertung zu Werbezwecken findet nicht statt. Die Logfiles werden nach spätestens 7 Tagen gelöscht, sofern sie nicht zur Aufklärung eines konkreten Sicherheitsvorfalls länger benötigt werden. Der Hosting-Dienstleister verarbeitet die Daten in unserem Auftrag auf Grundlage eines Vertrags zur Auftragsverarbeitung nach Art. 28 DSGVO. Soweit dabei Daten in ein Drittland außerhalb der EU bzw. des EWR übermittelt werden, erfolgt dies auf Grundlage geeigneter Garantien nach Art. 44 ff. DSGVO (z. B. EU-Standardvertragsklauseln oder ein Angemessenheitsbeschluss).\n\n3. Schriftarten, Analyse und Tracking\nDie verwendeten Schriftarten (DM Sans und Playfair Display) werden von unserem Server ausgeliefert; es wird keine Verbindung zu Google Fonts oder anderen Drittanbietern hergestellt. Wir setzen keine Analyse-, Tracking- oder Werbedienste, keine Social-Media-Plugins und keine Werbe-Cookies ein. Die Website lädt keine Inhalte von Drittanbietern automatisch nach. Links zu Instagram, Facebook und Google Maps werden erst durch Anklicken geöffnet; dabei gelten die Datenschutzbestimmungen der jeweiligen Anbieter.\n\n4. Speicherung im Browser (localStorage und sessionStorage)\nWir setzen keine Cookies zu Analyse- oder Marketingzwecken ein. Zur Funktion der Website speichert Ihr Browser lokal auf Ihrem Gerät:\n- \"kannva-lang\" (localStorage): Ihre gewählte Sprache (Deutsch/Englisch), damit die Website beim nächsten Besuch sowie bei Weiterleitungen von der Startseite und früheren Adressen die passende Sprache verwendet.\n- \"kannva-scroll\" (sessionStorage): vorübergehend Ihre Scrollposition beim Wechsel der Sprache, damit die neue Seite an derselben Stelle geöffnet wird. Der Eintrag wird nach dem Laden der Zielseite automatisch gelöscht.\nDiese Informationen werden nicht an uns übermittelt und Sie können sie jederzeit über die Einstellungen Ihres Browsers löschen. Die Speicherung ist für die von Ihnen gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 TDDDG; Art. 6 Abs. 1 lit. f DSGVO).\n\n5. Tischreservierung und Kontakt\nEine Tischreservierung ist über die Website nicht möglich. Die Reservierungsseite informiert über die telefonische Reservierung und enthält einen Anruf-Link. Wenn Sie uns telefonisch oder per E-Mail kontaktieren oder reservieren, verarbeiten wir die von Ihnen mitgeteilten Daten (z. B. Name, Telefonnummer, E-Mail-Adresse, Datum und Uhrzeit, Personenzahl und ggf. Anmerkungen) zur Bearbeitung Ihrer Anfrage bzw. Reservierung (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO). Wir löschen diese Daten, sobald sie für die Bearbeitung nicht mehr benötigt werden, sofern keine gesetzlichen Aufbewahrungspflichten (z. B. handels- oder steuerrechtliche Pflichten) entgegenstehen.\n\n6. Empfänger und Auftragsverarbeiter\nDer Hosting-Dienstleister hostet die Website und verarbeitet die unter Ziffer 2 genannten Server-Logfiles in unserem Auftrag. Für den E-Mail-Empfang nutzen wir Gmail (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Dabei kann es zu einer Übermittlung von Daten in Drittländer, insbesondere in die USA, kommen. Google LLC ist unter dem EU-US Data Privacy Framework zertifiziert; ergänzend gelten die EU-Standardvertragsklauseln. Eine Weitergabe an sonstige Dritte erfolgt nur, wenn wir gesetzlich dazu verpflichtet sind.\n\n7. Speicherdauer\nWir speichern personenbezogene Daten nur so lange, wie es für die jeweiligen Zwecke erforderlich ist oder gesetzliche Aufbewahrungsfristen bestehen. Details ergeben sich aus den vorstehenden Abschnitten.\n\n8. Ihre Rechte\nSie haben nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen eine Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Soweit Sie eine Einwilligung erteilt haben, können Sie diese jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Zudem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig für uns ist die Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59–61, 10555 Berlin (https://www.datenschutz-berlin.de).\n\n9. Keine automatisierte Entscheidungsfindung\nEine automatisierte Entscheidungsfindung einschließlich Profiling findet nicht statt.\n\n10. Datensicherheit und Änderungen\nDie Website wird über eine verschlüsselte HTTPS-Verbindung bereitgestellt. Wir treffen technische und organisatorische Maßnahmen, um Ihre Daten gegen Verlust und unbefugten Zugriff zu schützen. Wir können diese Datenschutzerklärung anpassen, wenn sich die Website oder die rechtlichen Rahmenbedingungen ändern. Es gilt die jeweils auf dieser Seite veröffentlichte Fassung.\n\nStand: Dezember 2026",
+      "en": "1. Controller\nThe controller responsible for data processing on this website is:\nHafiz Muhammad Umair\nKannVa Café & Coffee House\nWexstraße 23, 10715 Berlin, Germany\nPhone: +49 176 706 75964\nEmail: kannvacafe@gmail.com\n\n2. Hosting and server log files\nThis website is hosted by an external hosting provider. When you visit the website, the server automatically records information sent by your browser: IP address, date and time of access, requested address and file, amount of data transferred, HTTP status, referrer URL and browser/operating system details (user agent). This data is used for the secure and stable operation of the website, error analysis and abuse prevention (Art. 6(1)(f) GDPR). It is not combined with other data or used for advertising. Log files are deleted after no more than 7 days unless they are needed for longer to investigate a specific security incident. The hosting provider processes this data on our behalf under a data processing agreement pursuant to Art. 28 GDPR. Where data is transferred to a third country outside the EU or EEA, this is based on appropriate safeguards under Art. 44 et seq. GDPR (e.g. EU Standard Contractual Clauses or an adequacy decision).\n\n3. Fonts, analytics and tracking\nThe fonts used (DM Sans and Playfair Display) are served from our own server; no connection is made to Google Fonts or other third parties. We do not use analytics, tracking or advertising services, social media plugins or advertising cookies. The website does not automatically load content from third parties. Links to Instagram, Facebook and Google Maps are only opened when clicked; the privacy policies of those providers then apply.\n\n4. Storage in your browser (localStorage and sessionStorage)\nWe do not use cookies for analytics or marketing. To make the website work, your browser stores the following locally on your device:\n- \"kannva-lang\" (localStorage): your selected language (German/English), so that the website uses the right language on your next visit and when redirecting from the home page and legacy URLs.\n- \"kannva-scroll\" (sessionStorage): temporarily stores your scroll position when you switch languages so that the new page opens at the same place. The entry is deleted automatically after the target page loads.\nThis information is not transmitted to us and you can delete it at any time in your browser settings. This storage is strictly necessary for the function you requested (Section 25(2) TDDDG; Art. 6(1)(f) GDPR).\n\n5. Table reservations and contact\nTable reservations cannot be made through the website. The reservation page explains telephone reservations and provides a call link. If you contact us or make a reservation by phone or email, we process the data you provide (e.g. name, phone number, email address, date and time, party size and any notes) to handle your enquiry or reservation (Art. 6(1)(b) or (f) GDPR). We delete this data once it is no longer needed to handle your request, unless statutory retention obligations (e.g. commercial or tax law) require otherwise.\n\n6. Recipients and processors\nThe hosting provider hosts the website and processes the server log files described in Section 2 on our behalf. For receiving email we use Gmail (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland). This may involve transfers of data to third countries, in particular the USA. Google LLC is certified under the EU-US Data Privacy Framework; the EU Standard Contractual Clauses apply in addition. We only disclose data to other third parties where we are legally obliged to do so.\n\n7. Retention\nWe store personal data only for as long as necessary for the respective purposes or as required by statutory retention periods. Details are set out in the sections above.\n\n8. Your rights\nUnder the GDPR you have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object to processing based on Art. 6(1)(f) GDPR (Art. 21). Where you have given consent, you may withdraw it at any time with effect for the future (Art. 7(3)). You also have the right to lodge a complaint with a data protection supervisory authority. The authority responsible for us is the Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59–61, 10555 Berlin (https://www.datenschutz-berlin.de).\n\n9. No automated decision-making\nNo automated decision-making, including profiling, takes place.\n\n10. Data security and changes\nThe website is provided via an encrypted HTTPS connection. We take technical and organisational measures to protect your data against loss and unauthorised access. We may update this privacy policy if the website or the legal framework changes. The version published on this page applies.\n\nLast updated: December 2026"
+    }
+  }
+}
