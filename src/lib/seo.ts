@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { Lang } from "./types";
+import { withBasePath } from "./base-path";
 import { SITE_URL } from "./site-url";
 
 export type SeoPage =
@@ -68,7 +69,7 @@ export function rootMetadata(lang: Lang): Metadata {
     title: "KannVa Café & Coffee House Berlin",
     description: DESCS[lang],
     applicationName: SITE_NAME,
-    icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }] },
+    icons: { icon: [{ url: withBasePath("/favicon.svg"), type: "image/svg+xml" }] },
   };
 }
 

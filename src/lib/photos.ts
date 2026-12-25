@@ -1,3 +1,4 @@
+import { withBasePath } from "./base-path";
 import type { Lang, Localized } from "./types";
 
 export interface PhotoDef {
@@ -11,9 +12,10 @@ export interface PhotoDef {
 
 /**
  * Built-in brand photos (public/photos), WebP, several widths each.
- * STATUS: supplied by the owner; the files are AI-generated/edited (Gemini), so they are NOT verified
- * as authentic photographs of the premises or dishes. Alt texts only describe what is visible.
- * counterWall / coffeeCorner are tight crops that exclude garbled signs and menu boards.
+ * Supplied by the owner, who confirmed all images are authentic photographs
+ * taken at KannVa Café & Coffee House, including the food. Alt texts describe
+ * what is visible. counterWall / coffeeCorner are crops framing the counter
+ * and the KannVa lettering.
  */
 export const PHOTOS = {
   counterWall: {
@@ -129,10 +131,10 @@ export const PHOTOS = {
 } satisfies Record<string, PhotoDef>;
 
 export const photoSrcSet = (p: PhotoDef) =>
-  p.widths.map((w) => `/photos/${p.id}-${w}.webp ${w}w`).join(", ");
+  p.widths.map((w) => `${withBasePath(`/photos/${p.id}-${w}.webp`)} ${w}w`).join(", ");
 
 /** Default <img src>: the smallest variant that is at least 1024 px wide, else the largest. */
 export const photoSrc = (p: PhotoDef) =>
-  `/photos/${p.id}-${p.widths.find((w) => w >= 1024) ?? p.widths[p.widths.length - 1]}.webp`;
+  withBasePath(`/photos/${p.id}-${p.widths.find((w) => w >= 1024) ?? p.widths[p.widths.length - 1]}.webp`);
 
 export const photoAlt = (p: PhotoDef, lang: Lang) => p.alt[lang];

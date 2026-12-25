@@ -14,7 +14,7 @@
 //
 // This script flattens any `__next.*` directories into that expected filename.
 // On POSIX the export already writes flat files and this script does nothing.
-import { existsSync, readdirSync, renameSync, rmSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -55,4 +55,37 @@ function flatten(dir) {
 flatten(out);
 if (moved > 0) {
   console.log(`fix-export: flattened ${moved} RSC segment payload file(s)`);
+}
+
+// Next.js applies `basePath` to markup, scripts and Next assets, but not to
+// root-relative url('/fonts/...') references inside CSS. Rewrite those in the
+// exported stylesheets so sub-path hosting (GitHub Pages project sites) finds
+// the self-hosted fonts.
+const rawBasePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const basePath =
+  rawBasePath && rawBasePath !== "/"
+    ? `/${rawBasePath.replace(/^\/+|\/+$/g, "")}`
+    : "";
+
+if (basePath) {
+  let rewritten = 0;
+  function rewriteCss(dir) {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const full = join(dir, entry.name);
+      if (entry.isDirectory()) {
+        rewriteCss(full);
+      } else if (entry.name.endsWith(".css")) {
+        const css = readFileSync(full, "utf8");
+        const next = css.replace(/url\((['"]?)\/fonts\//g, `url($1${basePath}/fonts/`);
+        if (next !== css) {
+          writeFileSync(full, next, "utf8");
+          rewritten++;
+        }
+      }
+    }
+  }
+  rewriteCss(out);
+  if (rewritten > 0) {
+    console.log(`fix-export: prefixed font URLs in ${rewritten} stylesheet(s) with ${basePath}`);
+  }
 }

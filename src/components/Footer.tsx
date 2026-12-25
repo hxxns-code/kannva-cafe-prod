@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { withBasePath } from "@/lib/base-path";
 import { t } from "@/lib/i18n";
 import { localizedPath } from "@/lib/routes";
 import { DAYS, type Lang, type ShellData } from "@/lib/types";
@@ -28,7 +29,7 @@ export default function Footer({ lang, site }: { lang: Lang; site: ShellData }) 
     <footer className="site-footer">
       <div className="wrap foot-grid">
         <div>
-          <img className="foot-logo" src="/logo-gold.svg" alt="KannVa Café & Coffee House" width={135} height={64} />
+          <img className="foot-logo" src={withBasePath("/logo-gold.svg")} alt="KannVa Café & Coffee House" width={135} height={64} />
           <p className="muted">{t(lang, "footer_intro")}</p>
           {(s.instagramUrl || s.facebookUrl) && (
             <p className="social">

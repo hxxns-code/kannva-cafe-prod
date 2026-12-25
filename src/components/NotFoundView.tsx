@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { stripBasePath } from "@/lib/base-path";
 import { t } from "@/lib/i18n";
 import { preferredLang } from "@/lib/preferred-lang";
 import { localizedPath } from "@/lib/routes";
@@ -20,7 +21,7 @@ export default function NotFoundView({ site }: { site: ShellData }) {
   const [lang, setLang] = useState<Lang>("de");
 
   useEffect(() => {
-    const path = window.location.pathname;
+    const path = stripBasePath(window.location.pathname);
     const l: Lang =
       path === "/en" || path.startsWith("/en/")
         ? "en"

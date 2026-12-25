@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { withBasePath } from "@/lib/base-path";
 import { t } from "@/lib/i18n";
 import { preferredLang } from "@/lib/preferred-lang";
 import { localizedPath, type PageSegment } from "@/lib/routes";
@@ -11,7 +12,8 @@ import { localizedPath, type PageSegment } from "@/lib/routes";
  */
 export default function LangRedirect({ page }: { page: PageSegment }) {
   useEffect(() => {
-    window.location.replace(localizedPath(preferredLang(), page, window.location.hash));
+    const target = localizedPath(preferredLang(), page, window.location.hash);
+    window.location.replace(withBasePath(target));
   }, [page]);
 
   return (
@@ -21,7 +23,8 @@ export default function LangRedirect({ page }: { page: PageSegment }) {
       </p>
       <noscript>
         <p>
-          <a href={localizedPath("de", page)}>Deutsch</a> · <a href={localizedPath("en", page)}>English</a>
+          <a href={withBasePath(localizedPath("de", page))}>Deutsch</a> ·{" "}
+          <a href={withBasePath(localizedPath("en", page))}>English</a>
         </p>
       </noscript>
     </div>

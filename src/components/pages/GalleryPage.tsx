@@ -181,8 +181,8 @@ export default function GalleryPage({ lang }: { lang: Lang }) {
           </section>
           <p className="gallery-essay-note">
             {isGerman
-              ? "Die Bildwelt zeigt inszenierte Motive und ist kein dokumentarischer Nachweis der tatsächlichen Speisen oder Räumlichkeiten."
-              : "These are styled visual images, not documentary photographs verifying the actual dishes or premises."}
+              ? "Alle Aufnahmen wurden im KannVa Café & Coffee House gemacht und zeigen das Café sowie seine Speisen."
+              : "All photographs were taken at KannVa Café & Coffee House and show the café and its food."}
           </p>
         </div>
       )}

@@ -41,17 +41,18 @@ On Windows PowerShell, if `npm.ps1` is blocked by the execution policy, use `npm
 
 ### Environment
 
-Copy `.env.example` to `.env.production` (or export the variable in the build environment) before building for production:
+Copy `.env.example` to `.env.production` (or export the variables in the build environment) before building for production:
 
 ```bash
 NEXT_PUBLIC_SITE_URL=https://kannva.de
+NEXT_PUBLIC_BASE_PATH=
 ```
 
-This public origin is used for canonical links, `hreflang` alternates, Open Graph URLs/images, JSON-LD, `sitemap.xml` and `robots.txt`. It must be the final HTTPS origin without a path or trailing slash. If the live domain differs, set it before building — it is baked into the exported files.
+`NEXT_PUBLIC_SITE_URL` is the full public base URL (no trailing slash) used for canonical links, `hreflang` alternates, Open Graph URLs/images, JSON-LD, `sitemap.xml` and `robots.txt`. `NEXT_PUBLIC_BASE_PATH` is optional and only needed when hosting under a sub-path, such as the GitHub Pages project site (`NEXT_PUBLIC_BASE_PATH=/kannva-cafe-prod` with `NEXT_PUBLIC_SITE_URL=https://hxxns-code.github.io/kannva-cafe-prod`). When set, `basePath` in `next.config.ts` prefixes Next.js routes and chunks, and internal assets, redirects, language switching and the 404 page are prefixed through `src/lib/base-path.ts`. `scripts/fix-export.mjs` also rewrites the self-hosted font `url()` paths in the exported CSS because Next.js does not apply `basePath` to CSS `url()` references. Both values are baked into the exported files. Leave `NEXT_PUBLIC_BASE_PATH` empty for a custom domain at the site root (e.g. `https://kannva.de`).
 
 ### Windows build note
 
-Next.js 16.5.3 has a Windows-only static-export filename bug for RSC segment prefetch payloads: the export writes nested directories (`out/de/menu/__next.!KGRlKQ/de/menu/__PAGE__.txt`) while the client requests the flattened file (`__next.!KGRlKQ.de.menu.__PAGE__.txt`). `scripts/fix-export.mjs` flattens those files after `next build`; it is chained into `npm run build` and prints `fix-export: flattened 25 RSC segment payload file(s)` on Windows. On POSIX the export already writes flat files and the script is a no-op. Re-test this workaround whenever Next.js is upgraded.
+Next.js 16.5.3 has a Windows-only static-export filename bug for RSC segment prefetch payloads: the export writes nested directories (`out/de/menu/__next.!KGRlKQ/de/menu/__PAGE__.txt`) while the client requests the flattened file (`__next.!KGRlKQ.de.menu.__PAGE__.txt`). `scripts/fix-export.mjs` flattens those files after `next build`; it is chained into `npm run build` and prints `fix-export: flattened 25 RSC segment payload file(s)` on Windows. On POSIX the export already writes flat files and the script does nothing for that step. The script also rewrites `/fonts/...` CSS `url()` references when `NEXT_PUBLIC_BASE_PATH` is set, printing `fix-export: prefixed font URLs in 1 stylesheet(s) with /kannva-cafe-prod`. Re-test both steps whenever Next.js is upgraded.
 
 ## Project structure
 
@@ -73,15 +74,17 @@ src/
   lib/
     i18n.ts              DE/EN UI dictionary (English is typed against German)
     hours.ts             Europe/Berlin open/closed status
-    routes.ts, seo.ts, structured-data.ts, photos.ts, site-url.ts, types.ts
+    routes.ts, seo.ts, structured-data.ts, photos.ts, site-url.ts, base-path.ts, types.ts
 public/
   photos/                Responsive WebP brand photos (built-in set)
   images/about/          The 5 current about_images + their -640/-1024 WebP variants
   fonts/                 Self-hosted DM Sans + Playfair Display WOFF2 + OFL licences
   favicon.svg, logo-forest.svg, logo-gold.svg
 scripts/
-  fix-export.mjs         Windows RSC export filename workaround
+  fix-export.mjs         Windows RSC export filename fix + base-path CSS font URLs
   serve.mjs              Zero-dependency preview server for out/
+.github/
+  workflows/deploy-pages.yml  Builds with the Pages base path and deploys out/ to GitHub Pages
 ```
 
 Why the separate route groups: each language has its own `<html lang>` root layout, and the unprefixed paths are redirect helpers; route groups keep those layouts isolated without adding URL segments.
@@ -122,7 +125,19 @@ The site reproduces the current café content:
 
 ## Deployment
 
-`npm run build` writes the complete site to `out/` (about 5.8 MB, 174 files; the build reports 28 static routes/endpoints). Deploy the **contents of `out/`** to any HTTPS static host (Netlify, Cloudflare Pages, GitHub Pages, Vercel static, nginx/Apache, S3 + CDN). No Node server or database is required at runtime.
+### Live GitHub Pages site
+
+The `main` branch is built and deployed to **https://hxxns-code.github.io/kannva-cafe-prod/** by `.github/workflows/deploy-pages.yml` (GitHub Actions Pages source). On every push to `main` or manual `workflow_dispatch`, the workflow:
+
+1. installs with `npm ci` on Node 24,
+2. runs `npm run typecheck` and `npm run build` with `NEXT_PUBLIC_BASE_PATH=/kannva-cafe-prod` and `NEXT_PUBLIC_SITE_URL=https://hxxns-code.github.io/kannva-cafe-prod`,
+3. uploads `out/` with `actions/upload-pages-artifact` and deploys it with `actions/deploy-pages`.
+
+The public repository is required for GitHub Pages on the GitHub Free plan. `public/.nojekyll` is part of the export. The workflow build bakes the `/kannva-cafe-prod` base path into links, assets, redirects, 404 page, sitemap and robots; links below refer to paths inside that base (e.g. `https://hxxns-code.github.io/kannva-cafe-prod/de/`). A local `npm run build` without those variables still produces a root-hosted build for local preview or a custom domain.
+
+### Other static hosts / custom domain
+
+`npm run build` writes the complete site to `out/` (about 5.8 MB, 174 files; the build reports 28 static routes/endpoints). Deploy the **contents of `out/`** to any HTTPS static host (Netlify, Cloudflare Pages, GitHub Pages, Vercel static, nginx/Apache, S3 + CDN). No Node server or database is required at runtime. For a root custom domain such as `https://kannva.de`, build with `NEXT_PUBLIC_SITE_URL=https://kannva.de` and leave `NEXT_PUBLIC_BASE_PATH` empty.
 
 Hosting requirements:
 
@@ -159,4 +174,4 @@ Hosting requirements:
 - The 404 view receives only the trimmed `SHELL` object (phone, email, address, social URLs, opening hours, exceptions) rather than the full `SITE`. Do not pass full `SITE` to `NotFoundView`, or the legal texts will be serialized into `404.html` and the client bundle again.
 - `globalNotFound` in `next.config.ts` is still an experimental Next.js feature; `trailingSlash: true` and `output: "export"` are required for the current route/redirect setup. Do not remove the route groups without rechecking root-layout conflicts.
 - The preview server (`scripts/serve.mjs`) is a zero-dependency local tool for checking `out/`; it is not needed in production.
-- This folder is a Git repository tracking `main`, with remote `origin` at `https://github.com/hxxns-code/kannva-cafe-prod` (private). Build output (`out/`, `.next/`), `node_modules` and local env files are gitignored. Commit and push changes after content edits or dependency upgrades.
+- This folder is the public Git repository tracking `main`, with remote `origin` at `https://github.com/hxxns-code/kannva-cafe-prod` (public so GitHub Pages is available on the Free plan; the repo contains no secrets or env files). Build output (`out/`, `.next/`), `node_modules` and local env files are gitignored. Pushing to `main` triggers the Pages workflow. Commit and push changes after content edits or dependency upgrades.

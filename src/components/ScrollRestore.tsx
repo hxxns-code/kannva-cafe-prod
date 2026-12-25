@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { stripBasePath } from "@/lib/base-path";
 
 const KEY = "kannva-scroll";
 
@@ -19,7 +20,7 @@ export default function ScrollRestore() {
       if (
         typeof saved.path !== "string" ||
         typeof saved.y !== "number" ||
-        saved.path !== window.location.pathname ||
+        saved.path !== stripBasePath(window.location.pathname) ||
         window.location.hash
       ) {
         return;

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { stripBasePath, withBasePath } from "@/lib/base-path";
 import { LANGS, type Lang } from "@/lib/types";
 import { t, type TKey } from "@/lib/i18n";
 import type { OpenStatusSource } from "@/lib/hours";
@@ -18,7 +19,7 @@ const NAV_ITEMS: { page: PageSegment; label: TKey }[] = [
 ];
 
 function normalizePath(pathname: string | null): string {
-  const clean = (pathname || "/").replace(/\/+$/, "");
+  const clean = stripBasePath(pathname || "/").replace(/\/+$/, "");
   return clean || "/";
 }
 
@@ -50,10 +51,11 @@ export default function Header({
    */
   const switchTo = (next: Lang) => {
     if (next === lang) return;
-    const rest = window.location.pathname.replace(/^\/(de|en)(?=\/|$)/, "") || "/";
+    const rest =
+      stripBasePath(window.location.pathname).replace(/^\/(de|en)(?=\/|$)/, "") || "/";
     const hash = window.location.hash;
     const targetPath = `/${next}${rest.startsWith("/") ? rest : `/${rest}`}`;
-    const target = `${targetPath}${hash}`;
+    const target = `${withBasePath(targetPath)}${hash}`;
     try {
       localStorage.setItem("kannva-lang", next);
     } catch {
@@ -71,7 +73,7 @@ export default function Header({
     <header className="site-header">
       <div className="wrap bar">
         <Link href={localizedPath(lang)} className="wordmark">
-          <img src="/logo-forest.svg" alt="KannVa Café & Coffee House" width={110} height={52} />
+          <img src={withBasePath("/logo-forest.svg")} alt="KannVa Café & Coffee House" width={110} height={52} />
         </Link>
         <button
           type="button"
