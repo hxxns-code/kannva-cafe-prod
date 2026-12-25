@@ -5,6 +5,7 @@ import type { Lang } from "@/lib/types";
 import Footer from "./Footer";
 import Header from "./Header";
 import ScrollRestore from "./ScrollRestore";
+import ScrollTop from "./ScrollTop";
 
 /** Shared public shell: skip link, header, main landmark, footer. */
 export default function SiteLayout({ lang, children }: { lang: Lang; children: ReactNode }) {
@@ -19,6 +20,7 @@ export default function SiteLayout({ lang, children }: { lang: Lang; children: R
         {children}
       </main>
       <Footer lang={lang} site={SITE} />
+      <ScrollTop lang={lang} />
     </div>
   );
 }

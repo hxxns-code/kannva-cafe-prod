@@ -7,6 +7,18 @@ import { PHOTOS } from "@/lib/photos";
 import type { Lang, Localized, MenuItemData } from "@/lib/types";
 import { Photo } from "../Photo";
 
+const CATEGORY_EMOJI: Record<string, string> = {
+  pizza: "🍕",
+  kaffee: "☕",
+  tee: "🍵",
+  "saefte-mocktails": "🧃",
+  fruehstueck: "🍳",
+  pasta: "🍝",
+  "salat-suppe-snacks": "🥗",
+};
+
+const categoryEmoji = (slug: string) => CATEGORY_EMOJI[slug] ?? "🍽️";
+
 function norm(s: string) {
   return s
     .toLocaleLowerCase()
@@ -338,6 +350,7 @@ export default function MenuClient({
           <nav className="kmenu-chips" aria-label={t(lang, "menu_cats")}>
             {MENU_CATEGORIES.map((category) => (
               <a key={category.id} href={`#${category.slug}`} onClick={(e) => jumpToCategory(e, category.slug)}>
+                <span aria-hidden="true" className="kmenu-emoji">{categoryEmoji(category.slug)}</span>
                 {localized(category.name, lang).text}
               </a>
             ))}
@@ -374,6 +387,9 @@ export default function MenuClient({
                     <span> / {categoryCount}</span>
                   </p>
                   <h2 id={`h-${category.slug}`} lang={categoryName.lang}>
+                    <span aria-hidden="true" className="kmenu-emoji kmenu-emoji-lg">
+                      {categoryEmoji(category.slug)}
+                    </span>
                     {categoryName.text}
                   </h2>
                   {categoryNote.text && (

@@ -2,6 +2,7 @@ import type { Lang } from "./types";
 
 const de = {
   skip: "Zum Inhalt springen",
+  back_to_top: "Nach oben scrollen",
   nav_home: "Startseite",
   nav_menu: "Speisekarte",
   nav_about: "Über uns",
@@ -121,6 +122,7 @@ type Dict = Record<keyof typeof de, string>;
 // Typed as Dict: the build fails if a translation key is missing in English.
 const en: Dict = {
   skip: "Skip to content",
+  back_to_top: "Back to top",
   nav_home: "Home",
   nav_menu: "Menu",
   nav_about: "About",
