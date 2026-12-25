@@ -21,7 +21,7 @@ Additional generated routes:
 
 - `/`, `/menu/`, `/about/`, `/gallery/`, `/contact/`, `/reservation/`, `/impressum/`, `/datenschutz/` — legacy unprefixed URLs. Each is a small `noindex` page that redirects in the browser to the same page in the saved language (`localStorage["kannva-lang"]`), else the browser language (`en*` → English, everything else → German), keeping the hash. A `<noscript>` fallback offers both language links.
 - `/404.html` — single static not-found document used for every unknown URL. It detects `/en/…` or `/de/…` from the path (otherwise saved/browser language), switches document language/title, and renders the normal header/footer.
-- `/robots.txt` and `/sitemap.xml` — generated at build time from `NEXT_PUBLIC_SITE_URL` (default `https://kannva.de`). The sitemap lists all 16 localized pages with `hreflang` alternates.
+- `/robots.txt` and `/sitemap.xml` — generated at build time from `NEXT_PUBLIC_SITE_URL` (default `https://kannvacafe.de`). The sitemap lists all 16 localized pages with `hreflang` alternates.
 
 URLs use trailing slashes. All images, fonts and CSS are local; no request is made to third parties unless a visitor clicks an external link (Instagram, Facebook, Google Maps).
 
@@ -44,11 +44,11 @@ On Windows PowerShell, if `npm.ps1` is blocked by the execution policy, use `npm
 Copy `.env.example` to `.env.production` (or export the variables in the build environment) before building for production:
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://kannva.de
+NEXT_PUBLIC_SITE_URL=https://kannvacafe.de
 NEXT_PUBLIC_BASE_PATH=
 ```
 
-`NEXT_PUBLIC_SITE_URL` is the full public base URL (no trailing slash) used for canonical links, `hreflang` alternates, Open Graph URLs/images, JSON-LD, `sitemap.xml` and `robots.txt`. `NEXT_PUBLIC_BASE_PATH` is optional and only needed when hosting under a sub-path, such as the GitHub Pages project site (`NEXT_PUBLIC_BASE_PATH=/kannva-cafe-prod` with `NEXT_PUBLIC_SITE_URL=https://hxxns-code.github.io/kannva-cafe-prod`). When set, `basePath` in `next.config.ts` prefixes Next.js routes and chunks, and internal assets, redirects, language switching and the 404 page are prefixed through `src/lib/base-path.ts`. `scripts/fix-export.mjs` also rewrites the self-hosted font `url()` paths in the exported CSS because Next.js does not apply `basePath` to CSS `url()` references. Both values are baked into the exported files. Leave `NEXT_PUBLIC_BASE_PATH` empty for a custom domain at the site root (e.g. `https://kannva.de`).
+`NEXT_PUBLIC_SITE_URL` is the full public base URL (no trailing slash) used for canonical links, `hreflang` alternates, Open Graph URLs/images, JSON-LD, `sitemap.xml` and `robots.txt`. `NEXT_PUBLIC_BASE_PATH` is optional and only needed when hosting under a sub-path, such as the GitHub Pages project site (`NEXT_PUBLIC_BASE_PATH=/kannva-cafe-prod` with `NEXT_PUBLIC_SITE_URL=https://hxxns-code.github.io/kannva-cafe-prod`). When set, `basePath` in `next.config.ts` prefixes Next.js routes and chunks, and internal assets, redirects, language switching and the 404 page are prefixed through `src/lib/base-path.ts`. `scripts/fix-export.mjs` also rewrites the self-hosted font `url()` paths in the exported CSS because Next.js does not apply `basePath` to CSS `url()` references. Both values are baked into the exported files. Leave `NEXT_PUBLIC_BASE_PATH` empty for a custom domain at the site root (e.g. `https://kannvacafe.de`).
 
 ### Windows build note
 
@@ -137,7 +137,7 @@ The public repository is required for GitHub Pages on the GitHub Free plan. `pub
 
 ### Other static hosts / custom domain
 
-`npm run build` writes the complete site to `out/` (about 5.85 MB / 176 files including `.nojekyll`; the build reports 28 static routes/endpoints). Deploy the **contents of `out/`** to any HTTPS static host (Netlify, Cloudflare Pages, GitHub Pages, Vercel static, nginx/Apache, S3 + CDN). No Node server or database is required at runtime. For a root custom domain such as `https://kannva.de`, build with `NEXT_PUBLIC_SITE_URL=https://kannva.de` and leave `NEXT_PUBLIC_BASE_PATH` empty.
+`npm run build` writes the complete site to `out/` (about 5.85 MB / 176 files including `.nojekyll`; the build reports 28 static routes/endpoints). Deploy the **contents of `out/`** to any HTTPS static host (Netlify, Cloudflare Pages, GitHub Pages, Vercel static, nginx/Apache, S3 + CDN). No Node server or database is required at runtime. For a root custom domain such as `https://kannvacafe.de`, build with `NEXT_PUBLIC_SITE_URL=https://kannvacafe.de` and leave `NEXT_PUBLIC_BASE_PATH` empty.
 
 Hosting requirements:
 
@@ -146,7 +146,7 @@ Hosting requirements:
 - Serve all files in `out/`, including the `__next.*.txt` RSC prefetch payloads in every route directory. Plain-text MIME type (`text/plain` or `text/x-component`) is fine; they must not be blocked or rewritten. Unknown `?_rsc=…` query strings on static files are ignored by static hosts.
 - Recommended caching: hashed assets under `/_next/static/` → `Cache-Control: public, max-age=31536000, immutable`; HTML → `no-cache` or short cache; `/photos/`, `/images/`, `/fonts/` → long-lived cache. Enable HTTPS and gzip/brotli compression (CSS/JS/HTML are static text).
 - The client-side redirects for `/` and legacy paths are ordinary static HTML pages with `noindex, follow` and a `<noscript>` fallback. They rely on JavaScript; that is expected for this static export.
-- For SEO, build with `NEXT_PUBLIC_SITE_URL=https://kannva.de` and verify the deployed canonical/sitemap URLs point at the real domain. `robots.txt` allows all and points to `/sitemap.xml`.
+- For SEO, build with `NEXT_PUBLIC_SITE_URL=https://kannvacafe.de` and verify the deployed canonical/sitemap URLs point at the real domain. `robots.txt` allows all and points to `/sitemap.xml`.
 
 ### Post-deploy smoke check
 

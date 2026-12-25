@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { MENU_HALAL_CERTIFIED } from "@/content/menu";
 import { SITE } from "@/content/site";
 import { t } from "@/lib/i18n";
 import { PHOTOS } from "@/lib/photos";
@@ -41,6 +42,11 @@ export default function HomePage({ lang }: { lang: Lang }) {
               {SITE.address.postal_code} {SITE.address.city}
             </span>
             <CoverOpenStatus lang={lang} openingHours={SITE.openingHours} exceptions={SITE.exceptions} />
+            {MENU_HALAL_CERTIFIED && (
+              <span className="kv-halal">
+                <b aria-hidden="true">✓</b> {t(lang, "menu_halal")}
+              </span>
+            )}
           </div>
         </div>
 

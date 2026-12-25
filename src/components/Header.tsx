@@ -10,12 +10,12 @@ import type { OpenStatusSource } from "@/lib/hours";
 import { localizedPath, type PageSegment } from "@/lib/routes";
 import HeaderOpenStatus from "./HeaderOpenStatus";
 
-const NAV_ITEMS: { page: PageSegment; label: TKey; emoji: string }[] = [
-  { page: "", label: "nav_home", emoji: "🏠" },
-  { page: "menu", label: "nav_menu", emoji: "🍽️" },
-  { page: "about", label: "nav_about", emoji: "👋" },
-  { page: "gallery", label: "nav_gallery", emoji: "📸" },
-  { page: "contact", label: "nav_contact", emoji: "📍" },
+const NAV_ITEMS: { page: PageSegment; label: TKey }[] = [
+  { page: "", label: "nav_home" },
+  { page: "menu", label: "nav_menu" },
+  { page: "about", label: "nav_about" },
+  { page: "gallery", label: "nav_gallery" },
+  { page: "contact", label: "nav_contact" },
 ];
 
 function normalizePath(pathname: string | null): string {
@@ -93,7 +93,6 @@ export default function Header({
               className={isActive(item.page) ? "active" : undefined}
               aria-current={isActive(item.page) ? "page" : undefined}
             >
-              <span aria-hidden="true" className="nav-emoji">{item.emoji}</span>
               {t(lang, item.label)}
             </Link>
           ))}
@@ -102,7 +101,6 @@ export default function Header({
             className={isActive("reservation") ? "nav-cta active" : "nav-cta"}
             aria-current={isActive("reservation") ? "page" : undefined}
           >
-            <span aria-hidden="true" className="nav-emoji">📅</span>
             {t(lang, "nav_reserve")}
           </Link>
           <div className="lang" role="group" aria-label={t(lang, "lang_switch")}>
