@@ -159,4 +159,4 @@ Hosting requirements:
 - The 404 view receives only the trimmed `SHELL` object (phone, email, address, social URLs, opening hours, exceptions) rather than the full `SITE`. Do not pass full `SITE` to `NotFoundView`, or the legal texts will be serialized into `404.html` and the client bundle again.
 - `globalNotFound` in `next.config.ts` is still an experimental Next.js feature; `trailingSlash: true` and `output: "export"` are required for the current route/redirect setup. Do not remove the route groups without rechecking root-layout conflicts.
 - The preview server (`scripts/serve.mjs`) is a zero-dependency local tool for checking `out/`; it is not needed in production.
-- This folder is not currently a Git repository. Initializing Git before making further changes is recommended so content edits and dependency upgrades are tracked.
+- This folder is a Git repository tracking `main`, with remote `origin` at `https://github.com/hxxns-code/kannva-cafe-prod` (private). Build output (`out/`, `.next/`), `node_modules` and local env files are gitignored. Commit and push changes after content edits or dependency upgrades.
