@@ -1,28 +1,33 @@
 {
+  "halalCertified": true,
   "categories": [
     {
       "id": 1,
-      "slug": "fruehstueck",
+      "slug": "pizza",
       "name": {
-        "de": "Frühstück",
-        "en": "Breakfast"
+        "de": "Pizza & Naan",
+        "en": "Pizza & Naan"
       },
       "note": {
-        "de": "Alle Teller werden mit 2 Brötchen, Gurken, Tomaten, Marmelade, Butter und Oliven serviert.",
-        "en": "All plates are served with 2 bread rolls, cucumber, tomatoes, jam, butter and olives."
+        "de": "",
+        "en": ""
       },
       "items": [
         {
           "id": 1,
           "name": {
-            "de": "Rührei",
-            "en": "Scrambled eggs"
+            "de": "Margherita",
+            "en": "Margherita"
           },
           "description": {
-            "de": "Fein gewürztes Rührei",
-            "en": "Finely seasoned scrambled eggs"
+            "de": "Tomatensoße mit Käse / Mozzarella",
+            "en": "Tomato sauce with cheese / mozzarella"
           },
-          "price": "6.90",
+          "price": "8.50",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
           "available": true,
           "featured": false,
           "diet": {
@@ -35,16 +40,20 @@
         {
           "id": 2,
           "name": {
-            "de": "Rührei mit Sucuk",
-            "en": "Scrambled eggs with sucuk"
+            "de": "Mozzarella",
+            "en": "Mozzarella"
           },
           "description": {
-            "de": "Fein gewürztes Rührei mit Sucuk",
-            "en": "Finely seasoned scrambled eggs with sucuk"
+            "de": "Tomatensoße mit frischen Tomaten, Basilikum und Mozzarella",
+            "en": "Tomato sauce with fresh tomatoes, basil and mozzarella"
           },
-          "price": "7.90",
+          "price": "8.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
           "available": true,
-          "featured": true,
+          "featured": false,
           "diet": {
             "vegetarian": null,
             "vegan": null,
@@ -55,16 +64,20 @@
         {
           "id": 3,
           "name": {
-            "de": "Käseplatte",
-            "en": "Cheese platter"
+            "de": "Funghi",
+            "en": "Funghi"
           },
           "description": {
-            "de": "Brie, Mozzarella, Feta und Gouda, Salat",
-            "en": "Brie, mozzarella, feta and Gouda, salad"
+            "de": "Tomatensoße mit Käse / Mozzarella und Champignons",
+            "en": "Tomato sauce with cheese / mozzarella and mushrooms"
           },
-          "price": "7.90",
+          "price": "9.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
           "available": true,
-          "featured": true,
+          "featured": false,
           "diet": {
             "vegetarian": null,
             "vegan": null,
@@ -75,14 +88,18 @@
         {
           "id": 4,
           "name": {
-            "de": "Bauernfrühstück",
-            "en": "Farmer's breakfast"
+            "de": "Vegetariana",
+            "en": "Vegetariana"
           },
           "description": {
-            "de": "Fein gewürztes Rührei mit Kartoffeln",
-            "en": "Finely seasoned scrambled eggs with potatoes"
+            "de": "Tomatensoße mit Käse, Champignons, Paprika, Peperoni, Zwiebeln und Mais",
+            "en": "Tomato sauce with cheese, mushrooms, peppers, chilli peppers, onions and sweetcorn"
           },
-          "price": "8.50",
+          "price": "10.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
           "available": true,
           "featured": false,
           "diet": {
@@ -95,14 +112,42 @@
         {
           "id": 5,
           "name": {
-            "de": "Großes Frühstück für 1 Person",
-            "en": "Large breakfast for 1 person"
+            "de": "Quattro Formaggi",
+            "en": "Quattro Formaggi"
           },
           "description": {
-            "de": "",
-            "en": ""
+            "de": "Tomatensoße mit vier Käsesorten",
+            "en": "Tomato sauce with four types of cheese"
           },
-          "price": "8.90",
+          "price": "10.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 6,
+          "name": {
+            "de": "Salami",
+            "en": "Salami"
+          },
+          "description": {
+            "de": "Tomatensoße mit Käse / Mozzarella und Salami",
+            "en": "Tomato sauce with cheese / mozzarella and salami"
+          },
+          "price": "9.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
           "available": true,
           "featured": false,
           "diet": {
@@ -115,16 +160,20 @@
         {
           "id": 7,
           "name": {
-            "de": "Menemen klassisch",
-            "en": "Menemen, classic"
+            "de": "Sucuk",
+            "en": "Sucuk"
           },
           "description": {
-            "de": "Eier mit Lauchzwiebeln, Tomaten, Sucuk",
-            "en": "Eggs with spring onions, tomatoes, sucuk"
+            "de": "Tomatensoße mit Käse / Mozzarella und Sucuk",
+            "en": "Tomato sauce with cheese / mozzarella and sucuk"
           },
-          "price": "9.90",
+          "price": "10.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
           "available": true,
-          "featured": true,
+          "featured": false,
           "diet": {
             "vegetarian": null,
             "vegan": null,
@@ -135,14 +184,18 @@
         {
           "id": 8,
           "name": {
-            "de": "Menemen Vegetarisch",
-            "en": "Vegetarian Menemen"
+            "de": "Pollo",
+            "en": "Pollo"
           },
           "description": {
-            "de": "",
-            "en": ""
+            "de": "Tomatensoße mit Käse / Mozzarella und Hähnchen",
+            "en": "Tomato sauce with cheese / mozzarella and chicken"
           },
-          "price": "7.90",
+          "price": "10.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
           "available": true,
           "featured": false,
           "diet": {
@@ -155,14 +208,282 @@
         {
           "id": 9,
           "name": {
-            "de": "Französisches Frühstück",
-            "en": "French breakfast"
+            "de": "Tonno Zwiebel",
+            "en": "Tonno Zwiebel"
           },
           "description": {
-            "de": "1 Croissant mit Obst statt Brötchen",
-            "en": "1 croissant with fruit instead of bread rolls"
+            "de": "Tomatensoße mit Käse, Thunfisch und Zwiebeln",
+            "en": "Tomato sauce with cheese, tuna and onions"
           },
-          "price": "6.90",
+          "price": "11.50",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 10,
+          "name": {
+            "de": "Shrimps",
+            "en": "Shrimps"
+          },
+          "description": {
+            "de": "Tomatensoße mit Käse und Shrimps",
+            "en": "Tomato sauce with cheese and shrimps"
+          },
+          "price": "12.50",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 11,
+          "name": {
+            "de": "Scampi",
+            "en": "Scampi"
+          },
+          "description": {
+            "de": "Tomatensoße mit Käse / Mozzarella und Garnelen",
+            "en": "Tomato sauce with cheese / mozzarella and prawns"
+          },
+          "price": "11.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 12,
+          "name": {
+            "de": "Frutti di Mare",
+            "en": "Frutti di Mare"
+          },
+          "description": {
+            "de": "Tomatensoße mit Käse, Meeresfrüchten und Knoblauch",
+            "en": "Tomato sauce with cheese, seafood and garlic"
+          },
+          "price": "11.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 13,
+          "name": {
+            "de": "Hawaiian Pizza",
+            "en": "Hawaiian Pizza"
+          },
+          "description": {
+            "de": "Tomatensoße mit Ananas, Mozzarella und entweder Schinken oder Speck belegt",
+            "en": "Tomato sauce with pineapple, mozzarella and topped with either ham or bacon"
+          },
+          "price": "13.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 14,
+          "name": {
+            "de": "Mista",
+            "en": "Mista"
+          },
+          "description": {
+            "de": "Rindersalami, frische Pilze / gemischter Belag",
+            "en": "Beef salami, fresh mushrooms / mixed toppings"
+          },
+          "price": "12.50",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 15,
+          "name": {
+            "de": "Tandoori Chicken Pizza",
+            "en": "Tandoori Chicken Pizza"
+          },
+          "description": {
+            "de": "Mariniertes/Würziges Tandoori-Hähnchen, Mozzarella, rote Zwiebeln, Paprika, Mais, Oliven, frischer Koriander, Jalapeños",
+            "en": "Marinated/spicy tandoori chicken, mozzarella, red onions, peppers, sweetcorn, olives, fresh coriander, jalapeños"
+          },
+          "price": "12.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 16,
+          "name": {
+            "de": "Malai Boti Ranch Pizza",
+            "en": "Malai Boti Ranch Pizza"
+          },
+          "description": {
+            "de": "Cremig und aromatisch. Belag: Paprika, rote Zwiebeln, Mais, Oliven",
+            "en": "Creamy and aromatic. Toppings: peppers, red onions, sweetcorn, olives"
+          },
+          "price": "13.50",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 17,
+          "name": {
+            "de": "Kebab Pizza",
+            "en": "Kebab Pizza"
+          },
+          "description": {
+            "de": "Herzhaft und frisch gebacken. Belag: Paprika, rote Zwiebeln, Mais, Oliven",
+            "en": "Savoury and freshly baked. Toppings: peppers, red onions, sweetcorn, olives"
+          },
+          "price": "12.50",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 18,
+          "name": {
+            "de": "Paneer Tikka Pizza",
+            "en": "Paneer Tikka Pizza"
+          },
+          "description": {
+            "de": "Vegetarisch und würzig. Belag: Paprika, rote Zwiebeln, Mais, Oliven",
+            "en": "Vegetarian and spicy. Toppings: peppers, red onions, sweetcorn, olives"
+          },
+          "price": "11.90",
+          "group": {
+            "de": "Pizza",
+            "en": "Pizza"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 19,
+          "name": {
+            "de": "Chicken Naan",
+            "en": "Chicken Naan"
+          },
+          "description": {
+            "de": "Herzhaft gefülltes Naan",
+            "en": "Savoury filled naan"
+          },
+          "price": "9.90",
+          "group": {
+            "de": "Naan",
+            "en": "Naan"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 20,
+          "name": {
+            "de": "Keema Naan",
+            "en": "Keema Naan"
+          },
+          "description": {
+            "de": "Mit würziger Hackfleischfüllung",
+            "en": "With spicy minced meat filling"
+          },
+          "price": "9.90",
+          "group": {
+            "de": "Naan",
+            "en": "Naan"
+          },
           "available": true,
           "featured": false,
           "diet": {
@@ -176,227 +497,42 @@
     },
     {
       "id": 2,
-      "slug": "pizza",
+      "slug": "kaffee",
       "name": {
-        "de": "Pizza",
-        "en": "Pizza"
+        "de": "Kaffee Spezialitäten",
+        "en": "Coffee Specialties"
       },
       "note": {
-        "de": "",
-        "en": ""
+        "de": "Extras: Hafermilch (+0,50 €), Extra Shot Espresso (+1,50 €), Sirup (+0,50 €)",
+        "en": "Extras: oat milk (+€0.50), extra shot of espresso (+€1.50), syrup (+€0.50)"
       },
       "items": [
         {
-          "id": 11,
-          "name": {
-            "de": "Pizza Margherita",
-            "en": "Margherita pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "10.90",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 12,
-          "name": {
-            "de": "Pizza Mozzarella",
-            "en": "Mozzarella pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "10.90",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 13,
-          "name": {
-            "de": "Salami Pizza",
-            "en": "Salami pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "13.50",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 14,
-          "name": {
-            "de": "Pizza Champignons",
-            "en": "Mushroom pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "12.50",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 15,
-          "name": {
-            "de": "Vegetarische Pizza",
-            "en": "Vegetarian pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "11.90",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 16,
-          "name": {
-            "de": "Pizza Vier Käse",
-            "en": "Four cheese pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "12.90",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 17,
-          "name": {
-            "de": "Pizza Sucuk",
-            "en": "Sucuk pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "12.90",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 18,
-          "name": {
-            "de": "Tandoori Chicken Pizza",
-            "en": "Tandoori chicken pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "14.90",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 19,
-          "name": {
-            "de": "Thunfisch Pizza",
-            "en": "Tuna pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "13.50",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
-          "id": 20,
-          "name": {
-            "de": "Pizza Shrimps",
-            "en": "Shrimp pizza"
-          },
-          "description": {
-            "de": "",
-            "en": ""
-          },
-          "price": "13.90",
-          "available": true,
-          "featured": false,
-          "diet": {
-            "vegetarian": null,
-            "vegan": null,
-            "halal": null
-          },
-          "allergens": null
-        },
-        {
           "id": 21,
           "name": {
-            "de": "Pizza Scampi",
-            "en": "Scampi pizza"
+            "de": "Café Crème",
+            "en": "Café Crème"
           },
           "description": {
             "de": "",
             "en": ""
           },
-          "price": "13.90",
+          "prices": [
+            {
+              "label": {
+                "de": "Klein",
+                "en": "Small"
+              },
+              "price": "2.30"
+            },
+            {
+              "label": {
+                "de": "Groß",
+                "en": "Large"
+              },
+              "price": "3.00"
+            }
+          ],
           "available": true,
           "featured": false,
           "diet": {
@@ -409,14 +545,1580 @@
         {
           "id": 22,
           "name": {
-            "de": "Meeresfrüchte Pizza",
-            "en": "Seafood pizza"
+            "de": "Espresso",
+            "en": "Espresso"
           },
           "description": {
             "de": "",
             "en": ""
           },
-          "price": "13.90",
+          "prices": [
+            {
+              "label": {
+                "de": "Einfach",
+                "en": "Single"
+              },
+              "price": "2.00"
+            },
+            {
+              "label": {
+                "de": "Doppelt",
+                "en": "Double"
+              },
+              "price": "3.50"
+            }
+          ],
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 23,
+          "name": {
+            "de": "Cappuccino",
+            "en": "Cappuccino"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "prices": [
+            {
+              "label": {
+                "de": "Klein",
+                "en": "Small"
+              },
+              "price": "2.80"
+            },
+            {
+              "label": {
+                "de": "Groß",
+                "en": "Large"
+              },
+              "price": "3.50"
+            }
+          ],
+          "note": {
+            "de": "Iced +1,00 €",
+            "en": "Iced +€1.00"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 24,
+          "name": {
+            "de": "Morecca",
+            "en": "Morecca"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 25,
+          "name": {
+            "de": "Gugi Tebi",
+            "en": "Gugi Tebi"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 26,
+          "name": {
+            "de": "Latte Macchiato",
+            "en": "Latte Macchiato"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.70",
+          "note": {
+            "de": "Iced +1,00 €",
+            "en": "Iced +€1.00"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 27,
+          "name": {
+            "de": "Flat White",
+            "en": "Flat White"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 28,
+          "name": {
+            "de": "Milchkaffee",
+            "en": "Milk coffee"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 29,
+          "name": {
+            "de": "Frappé",
+            "en": "Frappé"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 30,
+          "name": {
+            "de": "Heiße Zitrone",
+            "en": "Hot lemon"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 31,
+          "name": {
+            "de": "Grisigio Fore",
+            "en": "Grisigio Fore"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "2.00",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "tee",
+      "name": {
+        "de": "Teesorten",
+        "en": "Tea"
+      },
+      "note": {
+        "de": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": 32,
+          "name": {
+            "de": "Ingwer-Zitronen-Tee",
+            "en": "Ginger lemon tea"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 33,
+          "name": {
+            "de": "Minztee",
+            "en": "Mint tea"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 34,
+          "name": {
+            "de": "Verschiedene Teesorten",
+            "en": "Assorted teas"
+          },
+          "description": {
+            "de": "Captain Earl Grey, Nordic Blueberry, Moroccan-Mint, French Vanilla mit Rooibos, Ceylon's Secret Black Tea, Sunrise Breakfast Assam Black Tea, Green Jewel Green Tea, Turmeric Treasure Turmeric Ginger Tea, Blue Sky Chamomile Verbena",
+            "en": "Captain Earl Grey, Nordic Blueberry, Moroccan-Mint, French Vanilla with Rooibos, Ceylon's Secret Black Tea, Sunrise Breakfast Assam Black Tea, Green Jewel Green Tea, Turmeric Treasure Turmeric Ginger Tea, Blue Sky Chamomile Verbena"
+          },
+          "prices": [
+            {
+              "label": {
+                "de": "Klein",
+                "en": "Small"
+              },
+              "price": "3.00"
+            },
+            {
+              "label": {
+                "de": "Kanne (groß)",
+                "en": "Pot (large)"
+              },
+              "price": "5.50"
+            }
+          ],
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "saefte-mocktails",
+      "name": {
+        "de": "Säfte & Mocktails",
+        "en": "Juices & Mocktails"
+      },
+      "note": {
+        "de": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": 35,
+          "name": {
+            "de": "Orange",
+            "en": "Orange"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.80",
+          "group": {
+            "de": "Säfte",
+            "en": "Juices"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 36,
+          "name": {
+            "de": "Apfel",
+            "en": "Apple"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.80",
+          "group": {
+            "de": "Säfte",
+            "en": "Juices"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 37,
+          "name": {
+            "de": "Wassermelone",
+            "en": "Watermelon"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.80",
+          "group": {
+            "de": "Säfte",
+            "en": "Juices"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 38,
+          "name": {
+            "de": "Lime Soda Salt",
+            "en": "Lime Soda Salt"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.50",
+          "group": {
+            "de": "Mocktails",
+            "en": "Mocktails"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 39,
+          "name": {
+            "de": "Coconut Kiss",
+            "en": "Coconut Kiss"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.50",
+          "group": {
+            "de": "Mocktails",
+            "en": "Mocktails"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 40,
+          "name": {
+            "de": "Strawberry Kiss",
+            "en": "Strawberry Kiss"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.50",
+          "group": {
+            "de": "Mocktails",
+            "en": "Mocktails"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 41,
+          "name": {
+            "de": "Mosquito",
+            "en": "Mosquito"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.50",
+          "group": {
+            "de": "Mocktails",
+            "en": "Mocktails"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 42,
+          "name": {
+            "de": "Mango Lassi",
+            "en": "Mango Lassi"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.80",
+          "group": {
+            "de": "Mocktails",
+            "en": "Mocktails"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 43,
+          "name": {
+            "de": "Salt Lassi",
+            "en": "Salt Lassi"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "group": {
+            "de": "Mocktails",
+            "en": "Mocktails"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "fruehstueck",
+      "name": {
+        "de": "Frühstück & Omelette",
+        "en": "Breakfast & Omelettes"
+      },
+      "note": {
+        "de": "Alle Frühstücksteller werden mit 2 Brötchen, Gurken, Tomaten, Marmelade, Butter und Oliven serviert.",
+        "en": "All breakfast plates are served with 2 bread rolls, cucumbers, tomatoes, jam, butter and olives."
+      },
+      "items": [
+        {
+          "id": 44,
+          "name": {
+            "de": "Rührei",
+            "en": "Scrambled eggs"
+          },
+          "description": {
+            "de": "Fein gewürztes Rührei",
+            "en": "Finely seasoned scrambled eggs"
+          },
+          "price": "6.90",
+          "group": {
+            "de": "Frühstück",
+            "en": "Breakfast"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 45,
+          "name": {
+            "de": "Rührei mit Sucuk",
+            "en": "Scrambled eggs with sucuk"
+          },
+          "description": {
+            "de": "Fein gewürztes Rührei mit Sucuk",
+            "en": "Finely seasoned scrambled eggs with sucuk"
+          },
+          "price": "7.90",
+          "group": {
+            "de": "Frühstück",
+            "en": "Breakfast"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 46,
+          "name": {
+            "de": "Käseplatte",
+            "en": "Cheese platter"
+          },
+          "description": {
+            "de": "Brie, Mozzarella, Feta und Gouda, Salat",
+            "en": "Brie, mozzarella, feta and Gouda, salad"
+          },
+          "price": "7.90",
+          "group": {
+            "de": "Frühstück",
+            "en": "Breakfast"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 47,
+          "name": {
+            "de": "Bauern Frühstück",
+            "en": "Farmer's breakfast"
+          },
+          "description": {
+            "de": "Fein gewürztes Rührei mit Kartoffeln",
+            "en": "Finely seasoned scrambled eggs with potatoes"
+          },
+          "price": "8.90",
+          "group": {
+            "de": "Frühstück",
+            "en": "Breakfast"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 48,
+          "name": {
+            "de": "Großes Frühstück",
+            "en": "Large breakfast"
+          },
+          "description": {
+            "de": "Verschiedene Wurstsorten mit Käse, Ei und Honig",
+            "en": "Assorted sausages with cheese, egg and honey"
+          },
+          "prices": [
+            {
+              "label": {
+                "de": "Für 1 Person",
+                "en": "For 1 person"
+              },
+              "price": "8.90"
+            },
+            {
+              "label": {
+                "de": "Für 2 Personen",
+                "en": "For 2 people"
+              },
+              "price": "12.90"
+            }
+          ],
+          "group": {
+            "de": "Frühstück",
+            "en": "Breakfast"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 49,
+          "name": {
+            "de": "Menemen Klassisch",
+            "en": "Classic menemen"
+          },
+          "description": {
+            "de": "Eier mit Lauchzwiebeln, Tomaten, Sucuk",
+            "en": "Eggs with spring onions, tomatoes, sucuk"
+          },
+          "price": "10.50",
+          "group": {
+            "de": "Frühstück",
+            "en": "Breakfast"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 50,
+          "name": {
+            "de": "Vegetarisch",
+            "en": "Vegetarian"
+          },
+          "description": {
+            "de": "Vegetarischer Frühstücksteller",
+            "en": "Vegetarian breakfast plate"
+          },
+          "price": "8.50",
+          "group": {
+            "de": "Frühstück",
+            "en": "Breakfast"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 51,
+          "name": {
+            "de": "Französisches Frühstück",
+            "en": "French breakfast"
+          },
+          "description": {
+            "de": "1 Croissant mit Obst statt Brötchen",
+            "en": "1 croissant with fruit instead of bread rolls"
+          },
+          "price": "6.90",
+          "group": {
+            "de": "Frühstück",
+            "en": "Breakfast"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 52,
+          "name": {
+            "de": "Omelette mit Zwiebel",
+            "en": "Onion omelette"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "5.50",
+          "group": {
+            "de": "Omelette",
+            "en": "Omelettes"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 53,
+          "name": {
+            "de": "Omelette mit Spinat & Käse",
+            "en": "Spinach & cheese omelette"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "6.90",
+          "group": {
+            "de": "Omelette",
+            "en": "Omelettes"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 54,
+          "name": {
+            "de": "Omelette mit Champignons & Käse",
+            "en": "Mushroom & cheese omelette"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "6.90",
+          "group": {
+            "de": "Omelette",
+            "en": "Omelettes"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 55,
+          "name": {
+            "de": "Avocado Toast",
+            "en": "Avocado toast"
+          },
+          "description": {
+            "de": "Avocado auf Toast",
+            "en": "Avocado on toast"
+          },
+          "price": "4.90",
+          "group": {
+            "de": "Omelette",
+            "en": "Omelettes"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "pasta",
+      "name": {
+        "de": "Pasta, Gnocchi & Lasagne",
+        "en": "Pasta, Gnocchi & Lasagne"
+      },
+      "note": {
+        "de": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": 56,
+          "name": {
+            "de": "Pasta Lambada",
+            "en": "Pasta Lambada"
+          },
+          "description": {
+            "de": "Tomatensoße mit Brokkoli",
+            "en": "Tomato sauce with broccoli"
+          },
+          "price": "8.90",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 57,
+          "name": {
+            "de": "Penne Napoli",
+            "en": "Penne Napoli"
+          },
+          "description": {
+            "de": "Tomatensoße, Sahnesoße",
+            "en": "Tomato sauce, cream sauce"
+          },
+          "price": "8.50",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 58,
+          "name": {
+            "de": "Penne Gorgonzola",
+            "en": "Penne Gorgonzola"
+          },
+          "description": {
+            "de": "Gorgonzola-Sahnesoße",
+            "en": "Gorgonzola cream sauce"
+          },
+          "price": "9.90",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 59,
+          "name": {
+            "de": "Spaghetti Bolognese",
+            "en": "Spaghetti Bolognese"
+          },
+          "description": {
+            "de": "Tomatensoße mit Hackfleisch und Käse",
+            "en": "Tomato sauce with minced meat and cheese"
+          },
+          "price": "9.90",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 60,
+          "name": {
+            "de": "Spaghetti Carbonara",
+            "en": "Spaghetti Carbonara"
+          },
+          "description": {
+            "de": "Sahnesoße mit Ei, Putenschinken und Parmesankäse",
+            "en": "Cream sauce with egg, turkey ham and Parmesan cheese"
+          },
+          "price": "10.50",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 61,
+          "name": {
+            "de": "Spaghetti Aglio Olio Scharf",
+            "en": "Spaghetti Aglio Olio (spicy)"
+          },
+          "description": {
+            "de": "Olivenöl mit Knoblauch, Tomaten und Petersilie",
+            "en": "Olive oil with garlic, tomatoes and parsley"
+          },
+          "price": "8.90",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 62,
+          "name": {
+            "de": "Spaghetti Marinara",
+            "en": "Spaghetti Marinara"
+          },
+          "description": {
+            "de": "Tomatensoße mit Knoblauch, Basilikum und Meeresfrüchten",
+            "en": "Tomato sauce with garlic, basil and seafood"
+          },
+          "price": "11.90",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 63,
+          "name": {
+            "de": "Spaghetti Aglio Olio e Gamberetti",
+            "en": "Spaghetti Aglio Olio e Gamberetti"
+          },
+          "description": {
+            "de": "Olivenöl mit Knoblauch, Tomaten und Shrimps",
+            "en": "Olive oil with garlic, tomatoes and shrimps"
+          },
+          "price": "10.90",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 64,
+          "name": {
+            "de": "Spaghetti Scampi",
+            "en": "Spaghetti Scampi"
+          },
+          "description": {
+            "de": "Olivenöl mit Knoblauch, Tomaten und Garnelen",
+            "en": "Olive oil with garlic, tomatoes and prawns"
+          },
+          "price": "12.90",
+          "group": {
+            "de": "Pasta",
+            "en": "Pasta"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 65,
+          "name": {
+            "de": "Gnocchi Napoli",
+            "en": "Gnocchi Napoli"
+          },
+          "description": {
+            "de": "Tomatensoße",
+            "en": "Tomato sauce"
+          },
+          "price": "8.90",
+          "group": {
+            "de": "Gnocchi",
+            "en": "Gnocchi"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 66,
+          "name": {
+            "de": "Gnocchi Gorgonzola",
+            "en": "Gnocchi Gorgonzola"
+          },
+          "description": {
+            "de": "Gorgonzola-Sahnesoße",
+            "en": "Gorgonzola cream sauce"
+          },
+          "price": "9.90",
+          "group": {
+            "de": "Gnocchi",
+            "en": "Gnocchi"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 67,
+          "name": {
+            "de": "Lasagna al Forno",
+            "en": "Lasagna al Forno"
+          },
+          "description": {
+            "de": "Tomatensoße mit Hackfleisch und Käse",
+            "en": "Tomato sauce with minced meat and cheese"
+          },
+          "price": "11.90",
+          "group": {
+            "de": "Lasagne",
+            "en": "Lasagna"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 68,
+          "name": {
+            "de": "Lasagna al Forno Vegetariana",
+            "en": "Lasagna al Forno Vegetariana"
+          },
+          "description": {
+            "de": "Tomatensoße mit gemischtem Gemüse und Käse",
+            "en": "Tomato sauce with mixed vegetables and cheese"
+          },
+          "price": "10.90",
+          "group": {
+            "de": "Lasagne",
+            "en": "Lasagna"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "salat-suppe-snacks",
+      "name": {
+        "de": "Salatteller, Suppe & Snacks",
+        "en": "Salads, Soup & Snacks"
+      },
+      "note": {
+        "de": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "id": 69,
+          "name": {
+            "de": "Insalata Verde",
+            "en": "Insalata Verde"
+          },
+          "description": {
+            "de": "Eisbergsalat mit Gurken und Tomaten",
+            "en": "Iceberg lettuce with cucumbers and tomatoes"
+          },
+          "price": "6.90",
+          "group": {
+            "de": "Salat",
+            "en": "Salad"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 70,
+          "name": {
+            "de": "Insalata Caprese",
+            "en": "Insalata Caprese"
+          },
+          "description": {
+            "de": "Tomaten mit Mozzarella, Olivenöl und frischem Basilikum",
+            "en": "Tomatoes with mozzarella, olive oil and fresh basil"
+          },
+          "price": "7.90",
+          "group": {
+            "de": "Salat",
+            "en": "Salad"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 71,
+          "name": {
+            "de": "Insalata Mista all'Italiana",
+            "en": "Insalata Mista all'Italiana"
+          },
+          "description": {
+            "de": "Eisbergsalat mit Tomaten, Gurken, Zwiebeln, Thunfisch, Ei, Oliven und Käse",
+            "en": "Iceberg lettuce with tomatoes, cucumbers, onions, tuna, egg, olives and cheese"
+          },
+          "price": "8.90",
+          "group": {
+            "de": "Salat",
+            "en": "Salad"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 72,
+          "name": {
+            "de": "Insalata Pollo",
+            "en": "Insalata Pollo"
+          },
+          "description": {
+            "de": "Eisbergsalat mit Tomaten, Gurken und Hähnchen",
+            "en": "Iceberg lettuce with tomatoes, cucumbers and chicken"
+          },
+          "price": "8.90",
+          "group": {
+            "de": "Salat",
+            "en": "Salad"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 73,
+          "name": {
+            "de": "Tomatensuppe",
+            "en": "Tomato soup"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "5.50",
+          "group": {
+            "de": "Suppe",
+            "en": "Soup"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 74,
+          "name": {
+            "de": "Gemüsesuppe",
+            "en": "Vegetable soup"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.90",
+          "group": {
+            "de": "Suppe",
+            "en": "Soup"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 75,
+          "name": {
+            "de": "Pommes",
+            "en": "French fries"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "3.50",
+          "group": {
+            "de": "Snacks",
+            "en": "Snacks"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 76,
+          "name": {
+            "de": "Mozzarella Sticks (6 Stück)",
+            "en": "Mozzarella sticks (6 pieces)"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "prices": [
+            {
+              "label": {
+                "de": "Ohne Pommes",
+                "en": "Without fries"
+              },
+              "price": "4.90"
+            },
+            {
+              "label": {
+                "de": "Mit Pommes",
+                "en": "With fries"
+              },
+              "price": "7.50"
+            }
+          ],
+          "group": {
+            "de": "Snacks",
+            "en": "Snacks"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 77,
+          "name": {
+            "de": "Chili Cheese Nuggets (6 Stück)",
+            "en": "Chili cheese nuggets (6 pieces)"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "prices": [
+            {
+              "label": {
+                "de": "Ohne Pommes",
+                "en": "Without fries"
+              },
+              "price": "4.90"
+            },
+            {
+              "label": {
+                "de": "Mit Pommes",
+                "en": "With fries"
+              },
+              "price": "7.50"
+            }
+          ],
+          "group": {
+            "de": "Snacks",
+            "en": "Snacks"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 78,
+          "name": {
+            "de": "Chicken Wings (6 Stück)",
+            "en": "Chicken wings (6 pieces)"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "prices": [
+            {
+              "label": {
+                "de": "Ohne Pommes",
+                "en": "Without fries"
+              },
+              "price": "5.90"
+            },
+            {
+              "label": {
+                "de": "Mit Pommes",
+                "en": "With fries"
+              },
+              "price": "8.50"
+            }
+          ],
+          "group": {
+            "de": "Snacks",
+            "en": "Snacks"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 79,
+          "name": {
+            "de": "Chicken Nuggets (6 Stück)",
+            "en": "Chicken nuggets (6 pieces)"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "prices": [
+            {
+              "label": {
+                "de": "Ohne Pommes",
+                "en": "Without fries"
+              },
+              "price": "4.90"
+            },
+            {
+              "label": {
+                "de": "Mit Pommes",
+                "en": "With fries"
+              },
+              "price": "7.90"
+            }
+          ],
+          "group": {
+            "de": "Snacks",
+            "en": "Snacks"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 80,
+          "name": {
+            "de": "Onion Rings mit Pommes",
+            "en": "Onion rings with fries"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "7.50",
+          "group": {
+            "de": "Snacks",
+            "en": "Snacks"
+          },
+          "available": true,
+          "featured": false,
+          "diet": {
+            "vegetarian": null,
+            "vegan": null,
+            "halal": null
+          },
+          "allergens": null
+        },
+        {
+          "id": 81,
+          "name": {
+            "de": "Samosa (2 Stück mit Soße)",
+            "en": "Samosa (2 pieces with sauce)"
+          },
+          "description": {
+            "de": "",
+            "en": ""
+          },
+          "price": "4.90",
+          "group": {
+            "de": "Snacks",
+            "en": "Snacks"
+          },
           "available": true,
           "featured": false,
           "diet": {
