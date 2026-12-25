@@ -32,8 +32,8 @@ jobs:
 
       - name: Typecheck and build static export
         env:
-          NEXT_PUBLIC_BASE_PATH: /kannva-cafe-prod
-          NEXT_PUBLIC_SITE_URL: https://hxxns-code.github.io/kannva-cafe-prod
+           NEXT_PUBLIC_BASE_PATH: ""
+           NEXT_PUBLIC_SITE_URL: https://kannvacafe.de
         run: |
           npm run typecheck
           npm run build
